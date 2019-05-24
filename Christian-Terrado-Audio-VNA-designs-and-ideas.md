@@ -15,4 +15,16 @@ Dominick and I have a project that is very far removed from what previous years 
 
 With this schematic, a prototype board was created. 
 
-![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/ChrisAnnTerra-patch-1/PrototypeReflectionBridge.jpg)
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/ChrisAnnTerra-patch-1/PrototypeReflectionBridge.jpg)\
+
+The prototype was tested with an oscillator, comparing the left and right side of the input reflection bridge and the output of the comparator. 
+
+# SOFTWARE DOCUMENTATION
+
+***
+## Software general purpose
+The software is supposed to create a frequency sweep of 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output. Using that information, the software will then give a user the impedance on a smith chart as well as a bode plot for magnitudes over frequencies. 
+
+## Software issues encountered
+The software has problems giving out the magnitude plot. Trying to compare the left and right channel has proven to be quite the monstrosity. There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+**
+The software has trouble process
