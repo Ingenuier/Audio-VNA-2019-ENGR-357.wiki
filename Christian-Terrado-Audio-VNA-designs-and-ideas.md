@@ -25,6 +25,8 @@ The prototype was tested with an oscillator, comparing the left and right side o
 ## Software general purpose
 The software is supposed to create a frequency sweep of 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output. Using that information, the software will then give a user the impedance on a smith chart as well as a bode plot for magnitudes over frequencies. 
 
+## Software solved issues
+The software is able to output the frequency sweep on both channels. 
+
 ## Software issues encountered
-The software has problems giving out the magnitude plot. Trying to compare the left and right channel has proven to be quite the monstrosity. There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+**
-The software has trouble process
+The software has problems giving out the magnitude plot. Trying to compare the left and right channel has proven to be quite the monstrosity. The magnitude plots as of version 1.5 have major issues with the left channel not having any recorded data, and right channel having recorded data that does not make sense. The comments on the code need to be updated as so much has changed since version 1.0 that some of the comments are useless and new ones need to be put in place. There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+** with the reflection bridge channel being **V-** and the input direct channel being **V+**.
