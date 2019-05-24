@@ -15,3 +15,4 @@ Dominick and I have a project that is very far removed from what previous years 
 
 With this schematic, a prototype board was created. 
 
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/ChrisAnnTerra-patch-1/PrototypeReflectionBridge.jpg)
