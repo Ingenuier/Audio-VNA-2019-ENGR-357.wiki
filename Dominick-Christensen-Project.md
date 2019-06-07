@@ -21,4 +21,8 @@ Once the prototype was complete, the PCB schematic was designed and the PCB foot
 
 # PCB Testing and Problems
 
-The path to victory was filled with thorny vines. though the PCB was tested and shown to be functioning correctly, because the software had to be written from mostly scratch, there was little that could be adapted from earlier projects, which resulted in a lot of bug fixing that took up project development time. The
+The path to victory was filled with thorny vines. though the PCB was tested and shown to be functioning correctly, because the software had to be written from mostly scratch, there was little that could be adapted from earlier projects, which resulted in a lot of bug fixing that took up project development time. The code is only about 70% functional at this point in time, though data creation and collection is fully functional, the interpolation of said data needs revision. Additionally, some results vary depending on which workstation the code is being tested on. Currently, testing the PCB with varying loads has returned incorrect data for expected gamma values. as a result of bad gamma values, the calculated load values were incorrect as well. Efforts are still ongoing to iron out these issues, and different solutions have been tested already.
+
+# Results
+
+
