@@ -11,13 +11,27 @@ Dominick and I have a project that is very far removed from what previous years 
 # INITIAL TESTING
 
 ***
-![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/ChrisAnnTerra-patch-1/CropOfSchematic.png)
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/CATVNAMain/CropOfSchematic.png)
 
 With this schematic, a prototype board was created. 
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/CATVNAMain/PrototypeReflectionBridge.jpg)
 
 The prototype was tested with an oscillator, comparing the left and right side of the input reflection bridge and the output of the comparator. 
+
+The prototype read all the values that we expected perfectly on an oscilloscope. Testing an open gave us a perfect matching wave back in phase,a short gave us a matching wave but 180 degrees out of phase, and a ZL = ZO gave us a zeroed out wave. 
+
+Because the prototype worked so well, it was believed that the schematic above was correct and there would be little to no hardware issues with the PCB. 
+
+# HARDWARE DOCUMENTATION
+
+***
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/CATVNAMain/CropOfSchematic.png)
+
+This same schematic was used to create the PCB. 
+
+
+
 
 # SOFTWARE DOCUMENTATION
 
@@ -26,10 +40,10 @@ The prototype was tested with an oscillator, comparing the left and right side o
 The software is supposed to create a frequency sweep of 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output. Using that information, the software will then give a user the impedance on a smith chart as well as a bode plot for magnitudes over frequencies. 
 
 ## Software solved issues
-The software is able to output the frequency sweep on both channels. 
+The software is able to output the frequency sweep on both channels. The software is also able to record the data to be used for a fast Fourier transform to get the magnitude and phase of the waves recorded. The code has also implemented a Cartesian to polar function that allowed us to get negative gamma values. 
 
 ## Software issues encountered
-The software has problems giving out the magnitude plot. Trying to compare the left and right channel has proven to be quite the monstrosity. The magnitude plots as of version 1.5 have major issues with the left channel not having any recorded data, and right channel having recorded data that does not make sense. The comments on the code need to be updated as so much has changed since version 1.0 that some of the comments are useless and new ones need to be put in place. At the moment it is believed to be an array issue, but I suspect that there is another problem that my team is overlooking. At the moment I have no leads and it is just a gut feeling, so at the moment the priority is to fix the array issue. 
+The gamma results have been disappointing. The only one that makes sense is the open which tends to calculate a gamma around 0.6. The short has a problem where the gamma is greater than -1, and the ZL = ZO is not equaling close to 0. I am unsure if its because we are taking in bad data, or if we are doing our calculations wrong. 
 
 ## Software that needs to be added
-There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+** with the reflection bridge channel being **V-** and the input direct channel being **V+**. Because the code is already taking advantage of MATLAB libraries, it is possible to use MATLAB's built in smith chart functions. There are plans to take code from Frohro's VNA designs and implement that into this project. 
+There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+** with the reflection bridge channel being **V-** and the input direct channel being **V+**. Because the code is already taking advantage of MATLAB libraries, it is possible to use MATLAB's built in smith chart functions.
