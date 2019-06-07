@@ -1,0 +1,24 @@
+# Abstract
+Vector Network Analyzers are instrumental in measuring the internal impedance of black box devices and extremely useful in analyzing how two devices interact with each other. Unfortunately, most VNAs are expensive, with a basic model costing as much as five hundred dollars. Dr. Frohne presented to the class a desire to design VNA that was affordable but also acceptably accurate in feedback. Since 2017, the Engineering Electronics II class has been incrementally working on making this VNA come to fruition as a class project. Taking the progress made from the efforts of previous classes, the goal for this particular project was to branch from the original design and to analyze frequencies specific to the audio output range. The steps to this solution to this problem involves improvements to software and to hardware.
+
+# Project Definition
+The overarching goal of the project that was started several years back has been to design, build, improve, and calibrate a Vector Network Analyzer device that offered both affordability and accuracy. Though most previous years built directly off of their predecessor's design, Dr. Frohne encouraged the current class to get creative and work on smaller individual projects. So in the case of this project, the goal has been shifted to design a VNA that is meant specifically for audio frequency devices.
+
+# Initial Testing
+Because of the drastic changes made from the previous year's project, there wasn't much utility in doing testing on the older PCB. Instead, a new design was prototyped onto a breadboard to test a reflection bridge that utilized a op amp to convert a differential signal into a single-ended signal in order to process a signal gained from a Sound Card. Shown below is a picture of the prototype breadboard
+
+(Insert Prototype Here)
+
+After the breadboard was prototyped, testing with a 1k Hz signal supplied by a laptop and measured by an osciloscope occurred to measure differing loads across the reflection bridge, a short should show a gamma value of -1 on the osciloscope, an open should show a value of 1, and a load that matched the characteristic impedance should show a value of 0. after several rounds of trial and error, we were able to pick out an appropriate design and Op Amp, and was able to move onto the design stage.
+
+# Project Build
+
+Once the prototype was complete, the PCB schematic was designed and the PCB footprint and gerber files were put together. One of the goals of the footprint was to try to even out the length of the traces to minimize error in loss. A picture of the schematic and pcb layout can be seen below.
+
+(INSERT SCHEMATIC HERE)
+
+(INSERT PCB LAYOUT HERE)
+
+# PCB Testing and Problems
+
+The path to victory was filled with thorny vines. though the PCB was tested and shown to be functioning correctly, because the software had to be written from mostly scratch, there was little that could be adapted from earlier projects, which resulted in a lot of bug fixing that took up project development time. The
