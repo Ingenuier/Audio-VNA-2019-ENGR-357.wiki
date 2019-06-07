@@ -28,9 +28,7 @@ Because the prototype worked so well, it was believed that the schematic above w
 ***
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/CATVNAMain/CropOfSchematic.png)
 
-This same schematic was used to create the PCB. 
-
-
+This same schematic was used to create the PCB. Which gave this layout
 
 
 # SOFTWARE DOCUMENTATION
