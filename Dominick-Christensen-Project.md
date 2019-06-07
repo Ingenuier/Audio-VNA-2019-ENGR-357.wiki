@@ -15,9 +15,9 @@ After the breadboard was prototyped, testing with a 1k Hz signal supplied by a l
 
 Once the prototype was complete, the PCB schematic was designed and the PCB footprint and gerber files were put together. One of the goals of the footprint was to try to even out the length of the traces to minimize error in loss. A picture of the schematic and PCB layout can be seen below.
 
-(INSERT SCHEMATIC HERE)
+![PCB Schematic](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Schematic.png)
 
-(INSERT PCB LAYOUT HERE)
+![PCB Layout](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/PCB%20Layout.PNG)
 
 # PCB Testing and Problems
 
