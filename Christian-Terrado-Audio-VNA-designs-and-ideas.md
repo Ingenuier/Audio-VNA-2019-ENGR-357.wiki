@@ -30,6 +30,7 @@ Because the prototype worked so well, it was believed that the schematic above w
 
 This same schematic was used to create the PCB. Which gave this layout
 
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/CATVNAMain/CropOfVNAPCB.png)
 
 # SOFTWARE DOCUMENTATION
 
