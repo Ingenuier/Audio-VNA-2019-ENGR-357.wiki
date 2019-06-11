@@ -54,4 +54,7 @@ The gamma results have been disappointing. The only one that makes sense is the 
 There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+** with the reflection bridge channel being **V-** and the input direct channel being **V+**. Because the code is already taking advantage of MATLAB libraries, it is possible to use MATLAB's built in smith chart functions.
 
 # CONCLUSION
+
+***
+
 The audio VNA has had great progress done on it, but it is stuck. The hardware has good insurance that it is working as the tests were conducted on 3 different types of prototypes based on the same design and had for the most part similar data. The software is struggling at what we believe to be the data processing. If this project were to continue, it is recommended that they check the data being recorded then more onto the gamma calculations. 
