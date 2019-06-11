@@ -1,6 +1,8 @@
 # Abstract
 Vector Network Analyzers are instrumental in measuring the internal impedance of black box devices and extremely useful in analyzing how two devices interact with each other. Unfortunately, most VNAs are expensive, with a basic model costing as much as five hundred dollars. Dr. Frohne presented to the class a desire to design VNA that was affordable but also acceptably accurate in feedback. Since 2017, the Engineering Electronics II class has been incrementally working on making this VNA come to fruition as a class project. Taking the progress made from the efforts of previous classes, the goal for this particular project was to branch from the original design and to analyze frequencies specific to the audio output range. The steps to this solution to this problem involves improvements to software and to hardware.
 
+My version of the project can be found in the DomChrist branch of the repository. Instructions user operation can be found in the readme file.
+
 # Project Definition
 The overarching goal of the project that was started several years back has been to design, build, improve, and calibrate a Vector Network Analyzer device that offered both affordability and accuracy. Though most previous years built directly off of their predecessor's design, Dr. Frohne encouraged the current class to get creative and work on smaller individual projects. So in the case of this project, the goal has been shifted to design a VNA that is meant specifically for audio frequency devices.
 
