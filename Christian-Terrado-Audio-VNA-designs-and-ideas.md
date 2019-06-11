@@ -56,6 +56,17 @@ The gamma results have been disappointing. The only one that makes sense is the 
 ## Software that needs to be added
 There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+** with the reflection bridge channel being **V-** and the input direct channel being **V+**. Adding the Smith Chart should not be terribly hard, but scikit-rf proved to be a little troublesome as the computer I am using cannot seem to find the library. 
 
+# Results
+
+***
+Data for Open 
+
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Open.png)
+
+Data for Short
+
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Closed.png)
+
 # CONCLUSION
 
 ***
