@@ -44,9 +44,6 @@ The PCB that was made seems to work properly, but only for certain computers. Ru
 ## Software general purpose
 The software is supposed to create a frequency sweep of 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output by taking a ratio of them. Using that information, the software will then give a user the impedance on a smith chart as well as a bode plot for magnitudes over frequencies. 
 
-## Software development purposes
-While testing, the 
-
 ## Software solved issues
 The software is able to output the frequency sweep on both channels. The software is also able to record the data to be used for a fast Fourier transform to get the magnitude and phase of the waves recorded. The code has also implemented a Cartesian to polar function that allowed us to get negative gamma values. 
 
