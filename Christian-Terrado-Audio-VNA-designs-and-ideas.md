@@ -61,14 +61,22 @@ There has been no great progress with the smith chart, but it is believed that t
 ***
 Data for Open 
 
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Debug%20-%20Open.PNG)
+
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Open.png)
+
+The data for open is not the best, but that could be because it is not calibrated yet. At the very least the data that we are seeing here makes sense. 
 
 Data for Short
 
+![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Debug%20-%20Closed.PNG)
+
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Closed.png)
+
+The data for short is broken as it surpasses -1.
 
 # CONCLUSION
 
 ***
 
-The audio VNA has had great progress done on it, but it is stuck. The hardware has good insurance that it is working as the tests were conducted on 3 different types of prototypes based on the same design and had for the most part similar data. The software is struggling at what we believe to be the data processing. If this project were to continue, it is recommended that they check the data being recorded then more onto the gamma calculations. 
+The audio VNA has had great progress done on it, but it is stuck. The hardware has good insurance that it is working as the tests were conducted on 3 different types of prototypes based on the same design and had for the most part similar data. The software is struggling at what we believe to be the data processing. If this project were to continue, it is recommended that they check the data being recorded then move onto the gamma calculations. 
