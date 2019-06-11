@@ -34,6 +34,8 @@ This same schematic was used to create the PCB. Which gave this layout
 
 This is an updated model which labels all the parts better and has the audio plug in a better position which allows for the audio jack to fit properly. 
 
+The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether is tests the left or right channel. 
+
 The PCB that was made seems to work properly, but only for certain computers. Running tests on multiple computers, there is a definite variation in the outcome depending on what computer is used. Adjusting the audio settings to be the same does not seem to help. 
 
 # SOFTWARE DOCUMENTATION
