@@ -6,7 +6,7 @@ This project focus was to create a new audio vector network analyzer that is spe
 # PROJECT DEFINITION
 
 ***
-Dominick and I have a project that is very far removed from what previous years have given us which puts us at starting from scratch. Project goal was to create an add-on to a reflection bridge that allows the reflection bridge to work with the sound card, USB 2.0 External Stereo Sound Adapter with Optical SPDIF Output - SD-AUD20101. The sound card is supposed to both output and record two channels. One channel is passed through the reflection bridge, while the other channel is directly sent to the sound card for recording. 
+Dominick and I have a project that is very far removed from what previous years have given us which puts us at starting from scratch. Project goal was to create an add-on to a reflection bridge that allows the reflection bridge to work with the sound card, USB 2.0 External Stereo Sound Adapter with Optical SPDIF Output - SD-AUD20101. The sound card is supposed to both output and record two channels. One channel is passed through the reflection bridge, while the other channel is directly sent to the sound card for recording. When program finishes recording, the program will then calculate the gamma and that gamma will be placed into a Smith Chart. 
 
 # INITIAL TESTING
 
@@ -36,18 +36,16 @@ This is an updated model which labels all the parts better and has the audio plu
 
 The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether is tests the left or right channel. 
 
-The PCB that was made seems to work properly, but only for certain computers. Running tests on multiple computers, there is a definite variation in the outcome depending on what computer is used. Adjusting the audio settings to be the same does not seem to help. 
+
 
 # SOFTWARE DOCUMENTATION
 
 ***
 ## Software general purpose
-The software is supposed to create a frequency sweep of 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output by taking a ratio of them. Using that information, the software will then give a user the impedance on a smith chart as well as a bode plot for magnitudes over frequencies. 
+The software is supposed to create a frequency sweep of 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output by taking a ratio of them. Using that information, the software will then give a user the impedance on a Smith Chart as well as a bode plot for magnitudes over frequencies. 
 
 ## Software solved issues
 The software is able to output the frequency sweep on both channels. The software is also able to record the data to be used for a fast Fourier transform to get the magnitude and phase of the waves recorded. The code has also implemented a Cartesian to polar function that allowed us to get negative gamma values. 
-
-
 
 # Results
 
@@ -68,8 +66,3 @@ Data for Short
 
 The data for short is broken as it surpasses -1.
 
-# CONCLUSION
-
-***
-
-The audio VNA has had great progress done on it, but it is stuck. The hardware has good insurance that it is working as the tests were conducted on 3 different types of prototypes based on the same design and had for the most part similar data. The software is struggling at what we believe to be the data processing. If this project were to continue, it is recommended that they check the data being recorded then move onto the gamma calculations. 
