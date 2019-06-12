@@ -34,12 +34,13 @@ This same schematic was used to create the PCB. Which gave this layout
 
 This is an updated model which labels all the parts better and has the audio plug in a better position which allows for the audio jack to fit properly. 
 
-The recommended resistor (labeled as R on the schematic) for this reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
+The resistors are not labeled and left as R because of flexibility. The value of R can be anything the user wants it to be, although the recommended resistor for R on the reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
 
 Recommended gain is 8 to counter the loss from the reflection bridge.
 
 The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether it tests the left or right channel. 
 
+Schematic needs new update to add bypass capacitors from +15V to GND and -15V to GND. This will also be referenced in the issues log. 
 
 # SOFTWARE DOCUMENTATION
 
@@ -69,4 +70,8 @@ Data for Short
 
 The data for short is broken as it surpasses -1.
 
+# FUTURE CONSIDERATIONS
 
+***
+
+Running the board on USB would be ideal, so that there is no more need for the large external power supply. There would be a bigger worry for cutoff as well as a need for a rail to rail operational amplifier that works off 0 to 5 volts.
