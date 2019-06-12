@@ -36,7 +36,7 @@ This is an updated model which labels all the parts better and has the audio plu
 
 The recommended resistor (labeled as R on the schematic) for this reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
 
-Recommended gain is 8 to counter the loss 
+Recommended gain is 8 to counter the loss from the reflection bridge.
 
 The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether it tests the left or right channel. 
 
