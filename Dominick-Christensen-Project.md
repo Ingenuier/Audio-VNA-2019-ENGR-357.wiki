@@ -27,6 +27,12 @@ Once the prototype was complete, the PCB schematic was designed and the PCB foot
 
 PCB testing has shown that the design from the breadboard prototype functioning, and moving the reflection bridge onto the PCB went without a hitch. further testing required to determine whether or not the data is being interpreted accurately.
 
+# Software Documentation
+
+In terms of using the software to test the board, the code is functional. As a breakaway from tradition a switch to python occurred to make use of many libraries available on the Python program. The code is currently capable of reading and writing audio signals and storing the data to several arrays. With the arrays we can currently plot the waveform of the input and output for debugging the board, and the majority of the code to calculate the reflection and the gamma is complete. future code to be added is Smith Chart functionality and calibration.
+
+In order to use the board, one must take a sound card and plug it into the adjacent ports on the board, and the device under test must be plugged into the final jack. The Sound Card can then be plugged into the computer, and the user simply just needs to execute the python file. After a short series of tests, the executable will return the reflection coefficient, and several plots of the input and output waves. 
+
 # Results
 Through the testing we've conducted using the reflection bridge, we've gotten this data shown below:
 ### Open Data
