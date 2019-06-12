@@ -36,9 +36,11 @@ This is an updated model which labels all the parts better and has the audio plu
 
 The resistors are not labeled and left as R because of flexibility. The value of R can be anything the user wants it to be, although the recommended resistor for R on the reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
 
-The op amp TL071 was chosen due to its low cost and ability to function at -15V to +15V. The -15V to +15V was to avoid clipping on the op amp as the sound card's output is definitely within that range. 
+Once an R value is chosen it is just a matter of following the math to pick the rest of the resistors. The gain on the op amp is 8 to counter the loss from the reflection bridge.
 
-Recommended gain is 8 to counter the loss from the reflection bridge.
+Capacitor was picked 10mf arbitrarily as it just needed to be big enough to take out the noise. 
+
+The op amp TL071 was chosen due to its low cost and ability to function at -15V to +15V. The -15V to +15V was to avoid clipping on the op amp as the sound card's output is definitely within that range. 
 
 The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether it tests the left or right channel. 
 
@@ -53,7 +55,11 @@ The software is supposed to create a frequency sweep of around 20Hz to 20kHz tha
 ## Software build
 The software is in Python, but hopefully will be expanded to MATLAB or Octave in the future. Python was used because it is more available than MATLAB and the team had more experience with Python compared to MATLAB. MATLAB was kept in mind because there was previous code for Smith Charts readily available from https://github.com/frohro/WWU-VNA/blob/master/Octave/SmithChart.m. 
 
+N variable was picked to be 9000 as it made the 2/(N*T) close to 20Hz. This is not a set needed value and can change based on preference. 
+
 The fast Fourier transform was recommended as a better way to get the max amplitudes from each frequency. 
+
+Code is heavily commented and goes into more specifics on each section. 
 
 # Results
 
