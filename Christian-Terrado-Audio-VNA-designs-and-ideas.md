@@ -58,21 +58,20 @@ The software is in Python, but hopefully will be expanded to MATLAB or Octave in
 ***
 Example of how the data displays as of the first try at implementing Smith Charts. 
 
+These results are still a work in progress.
+
 Data for Open 
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Debug%20-%20Open.PNG)
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Open.png)
 
-The data for open is not the best, but that could be because it is not calibrated yet. At the very least the data that we are seeing here makes sense. 
-
 Data for Short
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Debug%20-%20Closed.PNG)
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Closed.png)
-
-These results are still a work in progress. 
+ 
 
 # FUTURE CONSIDERATIONS
 
