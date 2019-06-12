@@ -52,7 +52,7 @@ Schematic needs new update to add bypass capacitors from +15V to GND and -15V to
 
 ***
 ## Software general purpose
-The software is supposed to create a frequency sweep of around 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output by taking a ratio of them. Using that information, the software will then give a user the impedance on a Smith Chart as well as a bode plot for magnitudes over frequencies. 
+The software is supposed to create a frequency sweep of around 20Hz to 20kHz that will output on both channels. It will then take the data that it records and have it compare the recorded input with the recorded output by taking a ratio of them. Using that information, the software will then give a user the impedance on a Smith Chart.
 
 ## Software build
 The software is in Python, but hopefully will be expanded to MATLAB or Octave in the future. Python was used because it is more available than MATLAB and the team had more experience with Python compared to MATLAB. MATLAB was kept in mind because there was previous code for Smith Charts readily available from https://github.com/frohro/WWU-VNA/blob/master/Octave/SmithChart.m. 
