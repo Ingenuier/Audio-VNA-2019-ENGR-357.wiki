@@ -36,9 +36,11 @@ This is an updated model which labels all the parts better and has the audio plu
 
 The resistors are not labeled and left as R because of flexibility. The value of R can be anything the user wants it to be, although the recommended resistor for R on the reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
 
+Accuracy can be traded for affordability. Smaller resistor tolerances will give better accuracy but good 600 Ohm resistors are a lot more expensive. 
+
 Once an R value is chosen it is just a matter of following the math to pick the rest of the resistors. The gain on the op amp is 8 to counter the loss from the reflection bridge.
 
-Capacitor was picked 10mf arbitrarily as it just needed to be big enough to take out the noise. 
+Capacitor was picked 10mF arbitrarily as it just needed to be big enough to take out the noise. 
 
 The op amp TL071 was chosen due to its low cost and ability to function at -15V to +15V. The -15V to +15V was to avoid clipping on the op amp as the sound card's output is definitely within that range. 
 
@@ -59,7 +61,7 @@ N variable was picked to be 9000 as it made the 2/(N*T) close to 20Hz. This is n
 
 The fast Fourier transform was recommended as a better way to get the max amplitudes from each frequency. 
 
-Code is heavily commented and goes into more specifics on each section. 
+Code is commented and goes into more specifics on each section. 
 
 # Results
 
@@ -85,4 +87,4 @@ Data for Short
 
 ***
 
-Running the board on USB would be ideal, so that there is no more need for the large external power supply. There would be a bigger worry for cutoff as well as a need for a rail to rail operational amplifier that works off 0 to 5 volts.
+Running the board on USB would be ideal, so that there is no more need for the large external power supply. There would be a bigger worry for cutoff as well as a need for a rail to rail op amp that works off 0 to 5 volts.
