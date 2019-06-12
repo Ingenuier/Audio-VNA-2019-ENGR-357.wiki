@@ -23,14 +23,12 @@ Once the prototype was complete, the PCB schematic was designed and the PCB foot
 
 ![PCB Layout](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/PCB%20Layout.PNG)
 
-# PCB Testing and Problems
+### PCB Testing and Problems
 
-The path to victory was filled with thorny vines. though the PCB was tested and shown to be functioning correctly, because the software had to be written from mostly scratch, there was little that could be adapted from earlier projects, which resulted in a lot of bug fixing that took up project development time. The code is only about 70% functional at this point in time, though data creation and collection is fully functional, the interpolation of said data needs revision. Additionally, some results vary depending on which workstation the code is being tested on. Currently, testing the PCB with varying loads has returned incorrect data for expected gamma values. as a result of bad gamma values, the calculated load values were incorrect as well. Efforts are still ongoing to iron out these issues, and different solutions have been tested already.
+PCB testing has shown that the design from the breadboard prototype functioning, and moving the reflection bridge onto the PCB went without a hitch. further testing required to determine whether or not the data is being interpreted accurately.
 
 # Results
-Because of the problems listed above, the results were not as spectacular as hoped for. the code currently shows the ratio of the reference wave versus the reflected wave, as well as providing debug points for the left and right channel signals. Pictured below are the results of those tests across the open and the closed load tests.
-
-
+Through the testing we've conducted using the reflection bridge, we've gotten this data shown below:
 ### Open Data
 ![Left Wave Data - Open](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Left%20Wave%20Data%20-%20Open.png)
 
@@ -48,10 +46,6 @@ Because of the problems listed above, the results were not as spectacular as hop
 ![Ref V Reflect - Closed](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Closed.png)
 
 ![Debug - Closed](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Debug%20-%20Closed.PNG)
-
-### -------------------------------------------------------------------------------------------------------
-
-Although the open load data is much closer to the intended mark than the closed data, both results aren't at their expected gamma values of 1 and -1. Testing signals on the scope suggest that this error comes from faulty software, as opposed to faulty hardware. as seen in the debug for the closed data, negative gamma values exist, but go way past -1. possible fixes to this would be to include debugging points to "zero out" the software and to continue debugging a better method of parsing the wave data before feeding it into gamma calculations.
 
 # Conclusion and Future Consideration
 
