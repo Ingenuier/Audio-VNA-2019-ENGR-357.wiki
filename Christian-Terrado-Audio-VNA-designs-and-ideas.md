@@ -82,6 +82,7 @@ Data for Short
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Closed.png)
  
+Future iterations of project will not display the refArray, reflection, reflectionmax, and reflectarray. Those displayed for testing purposes. 
 
 # FUTURE CONSIDERATIONS
 
