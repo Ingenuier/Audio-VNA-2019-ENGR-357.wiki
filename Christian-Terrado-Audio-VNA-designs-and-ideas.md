@@ -1,7 +1,7 @@
 # ABSTRACT
 
 ***
-This project focus was to create a new audio vector network analyzer that is specifically made to find the impedance of a device under test using a smith chart. 
+This project focus was to create a new audio vector network analyzer that is specifically made to find the impedance of a device under test using a smith chart. This VNA needed to be cheap and is more of an enhanced reflection bridge. 
 
 # PROJECT DEFINITION
 
