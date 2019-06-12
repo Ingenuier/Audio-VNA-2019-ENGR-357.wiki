@@ -36,6 +36,8 @@ This is an updated model which labels all the parts better and has the audio plu
 
 The resistors are not labeled and left as R because of flexibility. The value of R can be anything the user wants it to be, although the recommended resistor for R on the reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
 
+The op amp TL071 was chosen due to its low cost and ability to function at -15V to +15V. The -15V to +15V was to avoid clipping on the op amp as the sound card's output is definitely within that range. 
+
 Recommended gain is 8 to counter the loss from the reflection bridge.
 
 The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether it tests the left or right channel. 
@@ -54,6 +56,8 @@ The software is in Python, but hopefully will be expanded to MATLAB or Octave in
 # Results
 
 ***
+Example of how the data displays as of the first try at implementing Smith Charts. 
+
 Data for Open 
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Debug%20-%20Open.PNG)
@@ -68,7 +72,7 @@ Data for Short
 
 ![](https://github.com/Ingenuier/Audio-VNA-2019-ENGR-357/blob/DomChrist/Photos/Ref%20V%20Reflect%20-%20Closed.png)
 
-The data for short is broken as it surpasses -1.
+These results are still a work in progress. 
 
 # FUTURE CONSIDERATIONS
 
