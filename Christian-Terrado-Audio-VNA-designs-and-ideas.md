@@ -34,7 +34,8 @@ This same schematic was used to create the PCB. Which gave this layout
 
 This is an updated model which labels all the parts better and has the audio plug in a better position which allows for the audio jack to fit properly. 
 
-The recommended resistor for this reflection bridge is around 600 Ohms
+The recommended resistor for this reflection bridge is around 600 Ohms. This is because of the 600 Ohm standard for most audio devices. 
+
 The actual model built is just a little bit more crowded and lacks some labels, but it runs fine. This analyzer is only able to test one channel at a time. Where the jumper is placed decides whether it tests the left or right channel. 
 
 
