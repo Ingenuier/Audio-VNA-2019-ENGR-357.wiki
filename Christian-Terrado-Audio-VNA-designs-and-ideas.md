@@ -53,7 +53,7 @@ The software is supposed to create a frequency sweep of around 20Hz to 20kHz tha
 ## Software build
 The software is in Python, but hopefully will be expanded to MATLAB or Octave in the future. Python was used because it is more available than MATLAB and the team had more experience with Python compared to MATLAB. MATLAB was kept in mind because there was previous code for Smith Charts readily available from https://github.com/frohro/WWU-VNA/blob/master/Octave/SmithChart.m. 
 
-The fast Fourier transform was recommended as a better way to get the max amplitudes from each frequency.
+The fast Fourier transform was recommended as a better way to get the max amplitudes from each frequency. 
 
 # Results
 
