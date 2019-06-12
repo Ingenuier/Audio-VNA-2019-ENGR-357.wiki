@@ -47,11 +47,7 @@ The software is supposed to create a frequency sweep of 20Hz to 20kHz that will 
 ## Software solved issues
 The software is able to output the frequency sweep on both channels. The software is also able to record the data to be used for a fast Fourier transform to get the magnitude and phase of the waves recorded. The code has also implemented a Cartesian to polar function that allowed us to get negative gamma values. 
 
-## Software issues encountered
-The gamma results have been disappointing. The only one that makes sense is the open which tends to calculate a gamma around 0.6. The short has a problem where the gamma is greater than -1, and the ZL = ZO is not equaling close to 0. I am unsure if its because we are taking in bad data, or if we are doing our calculations wrong. 
 
-## Software that needs to be added
-There has been no great progress with the smith chart, but it is believed that the data needed to create the magnitude plot is the same for the smith chart. This is based on Γ= **V-**/**V+** with the reflection bridge channel being **V-** and the input direct channel being **V+**. Adding the Smith Chart should not be terribly hard, but scikit-rf proved to be a little troublesome as the computer I am using cannot seem to find the library. 
 
 # Results
 
